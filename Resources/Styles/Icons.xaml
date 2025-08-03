@@ -10,5 +10,9 @@
     <x:String x:Key="download">&#xf019;</x:String>
     <x:String x:Key="xmark">&#xf00d;</x:String>
     <x:String x:Key="house">&#xf015;</x:String>
+    <x:String x:Key="circle-question">&#xf059;</x:String>
+    <x:String x:Key="question">&#x3f;</x:String>
+    <x:String x:Key="list">&#xf03a;</x:String>
+    <x:String x:Key="rectangle-list">&#xf022;</x:String>
 
 </ResourceDictionary>

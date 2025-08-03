@@ -9,9 +9,34 @@
     <ShellContent
         Title="Startseite"
         ContentTemplate="{DataTemplate local:MainPage}"
-        Route="home" />
+        Route="home">
+        <ShellContent.Icon>
+            <FontImageSource
+                FontFamily="FARegular"
+                Color="Black"
+                Glyph="{StaticResource house}"/>
+        </ShellContent.Icon>
+    </ShellContent>
+    <ShellContent
+        Title="Fragen"
+        ContentTemplate="{DataTemplate local:Pages.QuestionListPage}"
+        Route="questions">
+        <ShellContent.Icon>
+            <FontImageSource
+                FontFamily="FARegular"
+                Color="Black"
+                Glyph="{StaticResource rectangle-list}"/>
+        </ShellContent.Icon>
+    </ShellContent>
     <ShellContent
         Title="Über"
         Route="about"
-        ContentTemplate="{DataTemplate local:Pages.AboutPage}" />
+        ContentTemplate="{DataTemplate local:Pages.AboutPage}">
+        <ShellContent.Icon>
+            <FontImageSource
+                FontFamily="FARegular"
+                Color="Black"
+                Glyph="{StaticResource circle-question}"/>
+        </ShellContent.Icon>
+    </ShellContent>
 </Shell>

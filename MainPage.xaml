@@ -11,7 +11,6 @@
             <FlexLayout AlignSelf="Stretch" JustifyContent="SpaceBetween">
                 <HorizontalStackLayout>
                     <Button
-                        x:Name="NewDBBtn"
                         Text="Neuer Fragenbaum" 
                         SemanticProperties.Hint="Neue Fragenbaum-Datenbank"
                         ToolTipProperties.Text="Neue Fragenbaum-Datenbank"
@@ -24,9 +23,8 @@
                         </Button.ImageSource>
                     </Button>
                     <Button
-                        x:Name="OpenDBBtn"
                         Text="Fragenbaum öffnen" 
-                        Margin="10,0,0,0"
+                        Margin="10,0,10,0"
                         SemanticProperties.Hint="Fragenbaum-Datenbank öffnen"
                         ToolTipProperties.Text="Fragenbaum-Datenbank öffnen"
                         Clicked="OnOpenDBBtnClicked">
@@ -37,10 +35,21 @@
                                 Color="White"/>
                         </Button.ImageSource>
                     </Button>
+                    <Button
+                        Text="Zur Fragenliste" 
+                        IsEnabled="{Binding DatabaseLoaded}"
+                        SemanticProperties.Hint="Gehe zur Fragenliste"
+                        ToolTipProperties.Text="Gehe zur Fragenliste"
+                        Clicked="OnGotoQuestionsBtnClicked">
+                        <Button.ImageSource>
+                            <FontImageSource
+                                FontFamily="FASolid"
+                                Glyph="{StaticResource list}"
+                                Color="White"/>
+                        </Button.ImageSource>
+                    </Button>
                 </HorizontalStackLayout>
                 <Button
-                    x:Name="InfoBtn"
-                    Text="" 
                     WidthRequest="52"
                     SemanticProperties.Hint="Programm-Info"
                     ToolTipProperties.Text="Programm-Info"
@@ -48,7 +57,7 @@
                     <Button.ImageSource>
                         <FontImageSource
                                 FontFamily="FASolid"
-                                Glyph="{StaticResource info}"
+                                Glyph="{StaticResource question}"
                                 Color="White"/>
                     </Button.ImageSource>
                 </Button>
