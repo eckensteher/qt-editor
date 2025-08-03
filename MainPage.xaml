@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             Title="Fragenbaum - Willkommen"
+             x:Class="qt.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+            <FlexLayout AlignSelf="Stretch" JustifyContent="SpaceBetween">
+                <HorizontalStackLayout>
+                    <Button
+                        x:Name="NewDBBtn"
+                        Text="Neuer Fragenbaum" 
+                        SemanticProperties.Hint="Neue Fragenbaum-Datenbank"
+                        ToolTipProperties.Text="Neue Fragenbaum-Datenbank"
+                        Clicked="OnNewDBBtnClicked">
+                        <Button.ImageSource>
+                            <FontImageSource
+                                FontFamily="FASolid"
+                                Glyph="{StaticResource plus}"
+                                Color="White"/>
+                        </Button.ImageSource>
+                    </Button>
+                    <Button
+                        x:Name="OpenDBBtn"
+                        Text="Fragenbaum öffnen" 
+                        Margin="10,0,0,0"
+                        SemanticProperties.Hint="Fragenbaum-Datenbank öffnen"
+                        ToolTipProperties.Text="Fragenbaum-Datenbank öffnen"
+                        Clicked="OnOpenDBBtnClicked">
+                        <Button.ImageSource>
+                            <FontImageSource
+                                FontFamily="FASolid"
+                                Glyph="{StaticResource folder-open}"
+                                Color="White"/>
+                        </Button.ImageSource>
+                    </Button>
+                </HorizontalStackLayout>
+                <Button
+                    x:Name="InfoBtn"
+                    Text="" 
+                    WidthRequest="52"
+                    SemanticProperties.Hint="Programm-Info"
+                    ToolTipProperties.Text="Programm-Info"
+                    Clicked="OnOpenDBBtnClicked">
+                    <Button.ImageSource>
+                        <FontImageSource
+                                FontFamily="FASolid"
+                                Glyph="{StaticResource info}"
+                                Color="White"/>
+                    </Button.ImageSource>
+                </Button>
+            </FlexLayout>
+            <Image
+                Source="felix1.jpg"
+                Aspect="AspectFill" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

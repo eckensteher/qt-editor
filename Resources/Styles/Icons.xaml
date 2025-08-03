@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<?xaml-comp compile="true" ?>
+<ResourceDictionary 
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml">
+
+    <x:String x:Key="folder-open">&#xf07c;</x:String>
+    <x:String x:Key="plus">&#x002b;</x:String>
+    <x:String x:Key="info">&#xf129;</x:String>
+    <x:String x:Key="download">&#xf019;</x:String>
+    <x:String x:Key="xmark">&#xf00d;</x:String>
+
+</ResourceDictionary>
