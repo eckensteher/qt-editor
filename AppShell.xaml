@@ -7,8 +7,11 @@
     Title="eckensteher Fragenbaum">
 
     <ShellContent
-        Title="Home"
+        Title="Startseite"
         ContentTemplate="{DataTemplate local:MainPage}"
-        Route="MainPage" />
-
+        Route="home" />
+    <ShellContent
+        Title="Über"
+        Route="about"
+        ContentTemplate="{DataTemplate local:Pages.AboutPage}" />
 </Shell>

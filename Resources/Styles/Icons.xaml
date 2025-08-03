@@ -9,5 +9,6 @@
     <x:String x:Key="info">&#xf129;</x:String>
     <x:String x:Key="download">&#xf019;</x:String>
     <x:String x:Key="xmark">&#xf00d;</x:String>
+    <x:String x:Key="house">&#xf015;</x:String>
 
 </ResourceDictionary>

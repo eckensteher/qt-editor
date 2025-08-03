@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="qt.Pages.AboutPage"
+             Title="Über Fragenbaum">
+    <FlexLayout Direction="Column" Padding="30,0">
+        <Button
+            Text="" 
+            WidthRequest="62"
+            SemanticProperties.Hint="Startseite"
+            ToolTipProperties.Text="Startseite"
+            Clicked="OnHomeBtnClicked">
+            <Button.ImageSource>
+                <FontImageSource
+                                FontFamily="FASolid"
+                                Glyph="{StaticResource house}"
+                                Color="White"/>
+            </Button.ImageSource>
+        </Button>
+        <Label HorizontalTextAlignment="Center">
+            <Label.FormattedText>
+                <FormattedString>
+                    <Span Text="eckensteher.github.io"
+                          TextColor="#13355c"
+                          FontSize="Header"
+                          TextDecorations="Underline">
+                        <Span.GestureRecognizers>
+                            <TapGestureRecognizer Command="{Binding TapCommand}"
+                                              CommandParameter="https://eckensteher.github.io" />
+                        </Span.GestureRecognizers>
+                    </Span>
+                </FormattedString>
+            </Label.FormattedText>
+        </Label>
+        <Label HorizontalTextAlignment="Center" 
+            Text="Fragenbaum"
+            Margin="20"
+            FontSize="Header" />
+    </FlexLayout>
+</ContentPage>

@@ -20,9 +20,9 @@ namespace qt
             Trace.WriteLine("new");
         }
 
-        private void OnAboutBtnClicked(object sender, EventArgs e)
+        async private void OnAboutBtnClicked(object sender, EventArgs e)
         {
-            DisplayAlert("Alert", "You have been alerted", "OK");
+            await Shell.Current.GoToAsync("//about");
         }
     }
 }
